@@ -1,0 +1,550 @@
+
+<!-- =========================================================
+     COMMUNITY CHARGER - APP CONNEXTUS
+     BANNER DOWNLOAD APP
+========================================================= -->
+
+<section class="sic-app-banner">
+
+  <div class="sic-app-banner__container">
+
+    <!-- =========================================
+         COLONNA SINISTRA
+    ========================================= -->
+
+    <div class="sic-app-banner__content">
+
+      <!-- TITOLO -->
+
+      <h2 class="sic-app-banner__title">
+        La tua prossima ricarica?<br>
+        <span>A portata di app.</span>
+      </h2>
+
+      <!-- SOTTOTITOLO -->
+
+      <p class="sic-app-banner__description">
+  Trova i Community Charger, scegli dove fermarti e gestisci<br>
+  la ricarica dal tuo smartphone.
+</p>
+
+      <!-- =========================================
+           SCARICA L'APP CONNEXTUS
+      ========================================= -->
+
+      <p class="sic-app-banner__download-label">
+        Scarica l’app Connextus
+      </p>
+
+      <!-- =========================================
+           APP STORE / GOOGLE PLAY
+      ========================================= -->
+
+      <div class="sic-app-banner__stores">
+
+        <!-- =====================================
+             IMMAGINE 1 - APP STORE
+        ===================================== -->
+
+        <div class="sic-app-banner__store">
+
+          <a
+            href="https://apps.apple.com/it/app/connextus/id6759060371"
+            class="sic-app-banner__store-link"
+            aria-label="Scarica Connextus su App Store"
+          >
+
+            <img
+              src="https://assets.zyrosite.com/KAOL3lZnFqGTdVeo/app-store-BW6fpCUjDJKkiyZ3.png"
+              alt="Scarica su App Store"
+              class="sic-app-banner__store-image"
+            >
+
+          </a>
+
+        </div>
+
+        <!-- =====================================
+             IMMAGINE 2 - GOOGLE PLAY
+        ===================================== -->
+
+        <div class="sic-app-banner__store">
+
+          <a
+            href="https://play.google.com/store/apps/details?id=it.tuodominio.cittadinosolare"
+            class="sic-app-banner__store-link"
+            aria-label="Scarica Connextus su Google Play"
+          >
+
+            <img
+              src="https://assets.zyrosite.com/KAOL3lZnFqGTdVeo/play-store-KKzbjxGW1KrDYBnK.png"
+              alt="Disponibile su Google Play"
+              class="sic-app-banner__store-image"
+            >
+
+          </a>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+    <!-- =========================================
+         COLONNA DESTRA
+         IMMAGINE SPORGENTE SOPRA E SOTTO
+    ========================================= -->
+
+    <div class="sic-app-banner__visual">
+
+      <!-- =====================================
+           IMMAGINE 3 - BANNER DESTRO
+      ===================================== -->
+
+      <img
+        src="https://assets.zyrosite.com/KAOL3lZnFqGTdVeo/mappa-colonnine-app-f8x3Nkgqri2wZIeH.png"
+        alt="App Connextus e mappa dei Community Charger"
+        class="sic-app-banner__image"
+        loading="eager"
+        onload="this.nextElementSibling.hidden=true"
+        onerror="this.style.display='none';this.nextElementSibling.hidden=false"
+      >
+
+      <div class="sic-app-banner__placeholder" hidden>
+        Immagine non caricata. Verifica l'URL.
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap');
+
+
+/* =========================================================
+   GENERALE
+========================================================= */
+
+.sic-app-banner,
+.sic-app-banner * {
+  box-sizing: border-box;
+}
+
+.sic-app-banner {
+
+  --sic-app-blue: #3D86C6;
+  --sic-app-yellow: #F5B52B;
+  --sic-app-text: #3F454B;
+  --sic-app-bg: #FBFCFE;
+
+  width: 100%;
+  padding: 45px 24px;
+
+  font-family: "Montserrat", Arial, sans-serif;
+
+}
+
+
+/* =========================================================
+   CONTENITORE PRINCIPALE
+========================================================= */
+
+.sic-app-banner__container {
+
+  display: grid;
+  grid-template-columns: 1.12fr 0.88fr;
+  align-items: stretch;
+
+  position: relative;
+  isolation: isolate;
+
+  width: 100%;
+  max-width: 1140px;
+  min-height: 280px;
+
+  margin: 0 auto;
+
+  background: var(--sic-app-bg);
+  border-radius: 20px;
+
+  overflow: visible;
+
+}
+
+
+/* =========================================================
+   COLONNA SINISTRA
+========================================================= */
+
+.sic-app-banner__content {
+
+  position: relative;
+  z-index: 2;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+
+  padding: 28px 20px 28px 52px;
+
+}
+
+
+/* =========================================================
+   TITOLO
+========================================================= */
+
+.sic-app-banner__title {
+
+  margin: 0 0 16px;
+
+  color: var(--sic-app-blue);
+
+  font-family: "Montserrat", Arial, sans-serif;
+
+  font-size: clamp(29px, 3vw, 42px);
+  font-weight: 700;
+
+  line-height: 1.22;
+  letter-spacing: -0.7px;
+
+}
+
+.sic-app-banner__title span {
+  color: var(--sic-app-yellow);
+}
+
+
+/* =========================================================
+   SOTTOTITOLO
+========================================================= */
+
+.sic-app-banner__description {
+
+  max-width: 540px;
+
+  margin: 0 0 22px;
+
+  color: var(--sic-app-text);
+
+  font-size: 16px;
+  font-weight: 400;
+
+  line-height: 1.7;
+  letter-spacing: 0;
+
+}
+
+
+/* =========================================================
+   SCRITTA SCARICA L'APP CONNEXTUS
+========================================================= */
+
+.sic-app-banner__download-label {
+
+  margin: 0 0 10px;
+
+  color: var(--sic-app-text);
+
+  font-family: "Montserrat", Arial, sans-serif;
+
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.5;
+
+}
+
+
+/* =========================================================
+   APP STORE / GOOGLE PLAY
+========================================================= */
+
+.sic-app-banner__stores {
+
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 13px;
+
+}
+
+.sic-app-banner__store {
+
+  width: 155px;
+  flex-shrink: 0;
+
+}
+
+.sic-app-banner__store-link {
+
+  display: block;
+  width: 100%;
+
+  text-decoration: none;
+
+}
+
+.sic-app-banner__store-link:focus-visible {
+
+  outline: 3px solid var(--sic-app-blue);
+  outline-offset: 4px;
+  border-radius: 8px;
+
+}
+
+
+/* =========================================================
+   IMMAGINI APP STORE / GOOGLE PLAY
+========================================================= */
+
+.sic-app-banner__store-image {
+
+  display: block;
+
+  width: 100%;
+  height: auto;
+
+  object-fit: contain;
+
+  transition: transform 0.2s ease;
+
+}
+
+.sic-app-banner__store-link:hover
+.sic-app-banner__store-image {
+  transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   COLONNA DESTRA
+   SENZA SFONDI AGGIUNTIVI
+========================================================= */
+
+.sic-app-banner__visual {
+
+  position: relative;
+  z-index: 1;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 280px;
+
+  padding: 0;
+
+  background: transparent;
+  overflow: visible;
+
+}
+
+
+/* =========================================================
+   IMMAGINE PRINCIPALE
+   PIÙ GRANDE E LEGGERMENTE FUORI DAL BOX
+========================================================= */
+
+.sic-app-banner__image {
+
+  display: block;
+  position: absolute;
+
+  top: 50%;
+  right: -3%;
+
+  width: 123%;
+  height: 132%;
+
+  max-width: none;
+
+  transform: translateY(-50%);
+
+  object-fit: contain;
+  object-position: center;
+
+  background: transparent;
+  clip-path: none;
+
+}
+
+.sic-app-banner__image:not([src]),
+.sic-app-banner__image[src=""] {
+  display: none;
+}
+
+
+/* =========================================================
+   SEGNAPOSTO SE L'IMMAGINE NON SI CARICA
+========================================================= */
+
+.sic-app-banner__placeholder {
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 100%;
+  min-height: 280px;
+
+  padding: 20px;
+
+  background: transparent;
+
+  color: #7AA5C7;
+
+  font-size: 12px;
+  font-weight: 500;
+  text-align: center;
+
+}
+
+.sic-app-banner__placeholder[hidden] {
+  display: none !important;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1024px) {
+
+  .sic-app-banner__container {
+    grid-template-columns: 1fr 0.85fr;
+  }
+
+  .sic-app-banner__content {
+    padding: 26px 15px 26px 35px;
+  }
+
+  .sic-app-banner__title {
+    font-size: 32px;
+  }
+
+  .sic-app-banner__description {
+    font-size: 14px;
+  }
+
+  .sic-app-banner__store {
+    width: 140px;
+  }
+
+  .sic-app-banner__image {
+    width: 120%;
+    height: 128%;
+    right: -2%;
+  }
+
+}
+
+
+/* =========================================================
+   SMARTPHONE
+========================================================= */
+
+@media (max-width: 767px) {
+
+  .sic-app-banner {
+    padding: 35px 14px;
+  }
+
+  .sic-app-banner__container {
+
+    grid-template-columns: 1fr;
+
+    min-height: auto;
+    border-radius: 17px;
+
+  }
+
+  .sic-app-banner__content {
+    padding: 30px 25px 24px;
+  }
+
+  .sic-app-banner__title {
+
+    margin-bottom: 16px;
+
+    font-size: 29px;
+    line-height: 1.27;
+
+    letter-spacing: -0.4px;
+
+  }
+
+  .sic-app-banner__description {
+
+    margin-bottom: 20px;
+
+    font-size: 14px;
+    line-height: 1.75;
+
+  }
+
+  .sic-app-banner__stores {
+    gap: 10px;
+  }
+
+  .sic-app-banner__store {
+    width: 135px;
+  }
+
+  .sic-app-banner__visual {
+
+    min-height: 230px;
+    height: 230px;
+
+    background: transparent;
+
+  }
+
+  .sic-app-banner__image {
+
+    top: 50%;
+    right: -2%;
+
+    width: 108%;
+    height: 120%;
+
+    transform: translateY(-50%);
+
+    object-fit: contain;
+    object-position: center;
+
+  }
+
+  .sic-app-banner__placeholder {
+    min-height: 230px;
+  }
+
+}
+
+
+/* =========================================================
+   SMARTPHONE PICCOLI
+========================================================= */
+
+@media (max-width: 360px) {
+
+  .sic-app-banner__content {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .sic-app-banner__store {
+    width: 120px;
+  }
+
+  .sic-app-banner__stores {
+    gap: 8px;
+  }
+
+}
+
+</style>

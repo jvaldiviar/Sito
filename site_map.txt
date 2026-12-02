@@ -1,0 +1,34 @@
+| Page | Link |
+|---|---|
+| Home | [/] (https://www.solarinfocommunity.it/) |
+| Chi siamo | [/about1](https://www.solarinfocommunity.it/about1) |
+| Contatti | [/contact](https://www.solarinfocommunity.it/contact) |
+| Consulenze privati | [/consulenze-privati](https://www.solarinfocommunity.it/consulenze-privati) |
+| Comunità Solare Luce: energia condivisa | [/comunita-solare-luce](https://www.solarinfocommunity.it/comunita-solare-luce) |
+| Offerta Luce Domestica | [/offerta-luce-domestica](https://www.solarinfocommunity.it/offerta-luce-domestica) |
+| Scheda Luce Solare | [/scheda-luce-solare](https://www.solarinfocommunity.it/scheda-luce-solare) |
+| Scheda Luce Condivisa | [/scheda-luce-condivisa](https://www.solarinfocommunity.it/scheda-luce-condivisa) |
+| Smart meter | [/smart-meter](https://www.solarinfocommunity.it/smart-meter) |
+| Abbonamenti E-Driver | [/abbonamenti-e-driver](https://www.solarinfocommunity.it/abbonamenti-e-driver) |
+| Linea Flash | [/linea-flash](https://www.solarinfocommunity.it/linea-flash) |
+| Scheda FlashPlan | [/scheda-flashplan](https://www.solarinfocommunity.it/scheda-flashplan) |
+| Scheda FlashBattery | [/scheda-flashbattery](https://www.solarinfocommunity.it/scheda-flashbattery) |
+| App Connextus | [/app-connextus](https://www.solarinfocommunity.it/app-connextus) |
+| Porta un amico | [/porta-un-amico](https://www.solarinfocommunity.it/porta-un-amico) |
+| Consulenze imprese | [/consulenze-imprese](https://www.solarinfocommunity.it/consulenze-imprese) |
+| Offerta Luce Business | [/offerta-luce-business](https://www.solarinfocommunity.it/offerta-luce-business) |
+| CER tra Imprese | [/cer-tra-imprese](https://www.solarinfocommunity.it/cer-tra-imprese) |
+| E-Driver e colonnine aziendali | [/e-driver-e-colonnine-aziendali](https://www.solarinfocommunity.it/e-driver-e-colonnine-aziendali) |
+| Programma e Rating ESG | [/programma-e-rating-esg](https://www.solarinfocommunity.it/programma-e-rating-esg) |
+| Consulenze Comuni | [/consulenze-comuni](https://www.solarinfocommunity.it/consulenze-comuni) |
+| CER tra Comuni | [/cer-tra-comuni](https://www.solarinfocommunity.it/cer-tra-comuni) |
+| Colonnine di ricarica comunali | [/colonnine-di-ricarica-comunali](https://www.solarinfocommunity.it/colonnine-di-ricarica-comunali) |
+| Sportello Energia Connextus | [/sportello-energia-connextus](https://www.solarinfocommunity.it/sportello-energia-connextus) |
+| Connextus Sportello Energia | [/connextus-sportello-energia](https://www.solarinfocommunity.it/connextus-sportello-energia) |
+| Comunità Solari | [/comunita-solari](https://www.solarinfocommunity.it/comunita-solari) |
+| Comunità Solari, energia a Km0 | [/comunita-solari-energia-a-km0](https://www.solarinfocommunity.it/comunita-solari-energia-a-km0) |
+| Energia bene di comunità | [/energia-bene-di-comunita](https://www.solarinfocommunity.it/energia-bene-di-comunita) |
+| Città Solari, città sostenibili e solidali | [/citta-solari-citta-sostenibili-e-solidali](https://www.solarinfocommunity.it/citta-solari-citta-sostenibili-e-solidali) |
+| Educazione alla transizione energetica | [/educazione-alla-transizione-energetica](https://www.solarinfocommunity.it/educazione-alla-transizione-energetica) |
+| Politica sulla privacy | [/privacy-policy](https://www.solarinfocommunity.it/privacy-policy) |
+| Mobile App Privacy | [/mobile-app-privacy](https://www.solarinfocommunity.it/mobile-app-privacy) |
