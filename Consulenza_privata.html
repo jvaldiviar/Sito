@@ -1,0 +1,1493 @@
+
+<!-- =========================================================
+     SOLAR INFO COMMUNITY
+     COME INIZIARE? - PRENOTA UNA CONSULENZA
+
+     BANNER:
+     - Desktop invariato
+     - Smartphone invariato
+
+     POP-UP:
+     - Stesso funzionamento delle testimonianze FlashPlan
+     - Apertura tramite dialog.showModal()
+     - Posizionamento nella pagina principale
+     - Telefono mobile cliccabile
+     - Email con sola icona di copia
+========================================================= -->
+
+<section class="sic-plug-banner-minimal">
+
+  <div class="sic-plug-banner-minimal__inner">
+
+    <div class="sic-plug-banner-minimal__content">
+
+      <h2 class="sic-plug-banner-minimal__title">
+        Come iniziare?
+      </h2>
+
+      <!-- PULSANTE CONSULENZA -->
+
+      <button
+        type="button"
+        class="sic-plug-banner-minimal__button"
+        data-sic-consultation-open
+        aria-haspopup="dialog"
+      >
+        Prenota una consulenza
+      </button>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+<style>
+
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap');
+
+
+/* ==================================================
+   BANNER - STRUTTURA ORIGINALE
+================================================== */
+
+.sic-plug-banner-minimal,
+.sic-plug-banner-minimal * {
+  box-sizing: border-box;
+}
+
+.sic-plug-banner-minimal {
+  width: 100%;
+  padding: 10px 0 0;
+  font-family: "Montserrat", Arial, sans-serif;
+}
+
+.sic-plug-banner-minimal__inner {
+  position: relative;
+  width: 100%;
+  max-width: 1240px;
+  min-height: 235px;
+  margin: 0 auto;
+  padding: 34px 46px;
+
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+
+  border-radius: 34px;
+  overflow: hidden;
+
+  /* SFONDO PC - INVARIATO */
+
+  background-image:
+    linear-gradient(
+      90deg,
+      rgba(0,0,0,0.13) 0%,
+      rgba(0,0,0,0.24) 40%,
+      rgba(0,0,0,0.58) 100%
+    ),
+    url("https://assets.zyrosite.com/KAOL3lZnFqGTdVeo/collaborazione-in-ufficio-con-dati-condivisi-hQONxFZHFm97aPax.png");
+
+  background-size: cover;
+  background-position: left 15%;
+  background-repeat: no-repeat;
+}
+
+.sic-plug-banner-minimal__content {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  max-width: 460px;
+  text-align: left;
+}
+
+.sic-plug-banner-minimal__title {
+  margin: 0;
+  color: #FFFFFF;
+  font-size: 46px;
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -1.2px;
+  text-shadow: 0 2px 12px rgba(0,0,0,0.25);
+}
+
+
+/* ==================================================
+   PULSANTE PRENOTA UNA CONSULENZA
+================================================== */
+
+.sic-plug-banner-minimal__button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 54px;
+  margin-top: 22px;
+  padding: 15px 28px;
+
+  border: 0;
+  border-radius: 999px;
+  background: #3D86C6;
+  color: #FFFFFF;
+
+  font-family: "Montserrat", Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 500;
+  line-height: 1.3;
+  text-align: center;
+  text-decoration: none;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.sic-plug-banner-minimal__button:hover {
+  background: #2F6FA8;
+  color: #FFFFFF;
+  transform: translateY(-2px);
+}
+
+.sic-plug-banner-minimal__button:focus-visible {
+  outline: 3px solid #FFFFFF;
+  outline-offset: 4px;
+}
+
+
+/* ==================================================
+   SMARTPHONE - BANNER INVARIATO
+================================================== */
+
+@media (max-width: 767px) {
+
+  .sic-plug-banner-minimal {
+    padding-top: 6px;
+  }
+
+  .sic-plug-banner-minimal__inner {
+    min-height: 225px;
+    padding: 22px 22px;
+
+    align-items: flex-end;
+    justify-content: flex-start;
+
+    border-radius: 24px;
+
+    background-image:
+      linear-gradient(
+        180deg,
+        rgba(0,0,0,0.12) 0%,
+        rgba(0,0,0,0.28) 40%,
+        rgba(0,0,0,0.65) 100%
+      ),
+      url("https://assets.zyrosite.com/KAOL3lZnFqGTdVeo/collaborazione-in-ufficio-con-dati-condivisi-hQONxFZHFm97aPax.png");
+
+    background-size: cover;
+    background-position: 10% 75%;
+    background-repeat: no-repeat;
+  }
+
+  .sic-plug-banner-minimal__content {
+    max-width: 100%;
+  }
+
+  .sic-plug-banner-minimal__title {
+    font-size: 30px;
+    line-height: 1.12;
+  }
+
+  .sic-plug-banner-minimal__button {
+    min-height: 48px;
+    margin-top: 18px;
+    padding: 13px 22px;
+    font-size: 15px;
+  }
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+  .sic-plug-banner-minimal__button {
+    transition: none;
+  }
+
+}
+
+</style>
+
+
+<!-- =========================================================
+     STILI POP-UP CONSULENZA
+
+     Gli stili vengono trasferiti nella pagina principale
+     insieme alla finestra di dialogo.
+========================================================= -->
+
+<style id="sicConsultationDialogStyles">
+
+.sic-consultation-dialog,
+.sic-consultation-dialog * {
+  box-sizing: border-box;
+  font-family: "Montserrat", Arial, sans-serif !important;
+}
+
+
+/* ==================================================
+   FINESTRA DI DIALOGO
+
+   Stesso principio utilizzato per le testimonianze
+   FlashPlan con apertura tramite showModal().
+================================================== */
+
+dialog.sic-consultation-dialog {
+  position: fixed !important;
+  inset: 0 !important;
+
+  margin: auto !important;
+  transform: none !important;
+
+  width: min(450px, 94vw);
+  max-width: 94vw;
+
+  height: fit-content;
+  max-height: 90vh;
+  max-height: 90dvh;
+
+  padding: 34px 26px 28px;
+
+  border: 0;
+  border-radius: 22px;
+
+  background: #FFFFFF;
+  color: #3F444A;
+
+  text-align: center;
+
+  overflow: auto;
+
+  box-shadow:
+    0 15px 45px rgba(0,0,0,0.15);
+}
+
+dialog.sic-consultation-dialog:not([open]) {
+  display: none;
+}
+
+
+/* ==================================================
+   OSCURAMENTO DELL'INTERA PAGINA
+================================================== */
+
+.sic-consultation-dialog::backdrop {
+  background: rgba(20, 37, 47, 0.65);
+}
+
+
+/* ==================================================
+   PULSANTE CHIUSURA
+================================================== */
+
+.sic-consultation-dialog__close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 30px;
+  height: 30px;
+
+  padding: 0;
+
+  border: 0;
+  border-radius: 50%;
+
+  background: #F3F6F8;
+  color: #565656;
+
+  font-size: 24px;
+  font-weight: 400;
+  line-height: 1;
+
+  cursor: pointer;
+}
+
+.sic-consultation-dialog__close:hover {
+  background: #E5EDF3;
+}
+
+
+/* ==================================================
+   TITOLO POP-UP
+================================================== */
+
+.sic-consultation-dialog__title {
+  margin: 0;
+
+  color: #3F444A;
+
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.sic-consultation-dialog__description {
+  margin: 10px 0 24px;
+
+  color: #565656;
+
+  font-size: 14px;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+
+/* ==================================================
+   CONTENITORE OPZIONI DI CONTATTO
+================================================== */
+
+.sic-consultation-dialog__options {
+  display: flex;
+  flex-direction: column;
+
+  gap: 12px;
+
+  width: 100%;
+}
+
+
+/* ==================================================
+   SINGOLO BOX CONTATTO
+================================================== */
+
+.sic-consultation-dialog__option {
+  display: flex;
+  align-items: center;
+
+  gap: 13px;
+
+  width: 100%;
+  min-height: 76px;
+
+  padding: 13px 15px;
+
+  border: 1.5px solid #3D86C6;
+  border-radius: 13px;
+
+  background: #FFFFFF;
+  color: #3D86C6;
+
+  text-align: left;
+  text-decoration: none;
+
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease;
+}
+
+
+.sic-consultation-dialog__phone {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  flex: 1;
+  min-width: 0;
+  color: inherit;
+  text-decoration: none;
+}
+
+.sic-consultation-dialog__whatsapp {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 32px;
+  min-height: 44px;
+}
+
+.sic-consultation-dialog__whatsapp img {
+  display: block;
+  width: 28px;
+  height: 28px;
+  object-fit: contain;
+}
+
+a.sic-consultation-dialog__arrow {
+  text-decoration: none;
+}
+
+/* BOX TELEFONO CLICCABILE */
+
+a.sic-consultation-dialog__option {
+  cursor: pointer;
+}
+
+a.sic-consultation-dialog__option:hover {
+  background: #EDF6FC;
+  border-color: #2F6FA8;
+}
+
+
+/* ==================================================
+   ICONE TELEFONO E EMAIL
+================================================== */
+
+.sic-consultation-dialog__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 44px;
+  height: 44px;
+  flex: 0 0 44px;
+
+  border-radius: 50%;
+
+  background: #EDF6FC;
+  color: #3D86C6;
+}
+
+.sic-consultation-dialog__icon svg {
+  display: block;
+
+  width: 23px;
+  height: 23px;
+}
+
+
+/* ==================================================
+   TESTI OPZIONI
+================================================== */
+
+.sic-consultation-dialog__text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+
+  gap: 5px;
+
+  min-width: 0;
+}
+
+.sic-consultation-dialog__text strong {
+  color: #3D86C6;
+
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.sic-consultation-dialog__text span {
+  color: #565656;
+
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 1.4;
+
+  overflow-wrap: anywhere;
+}
+
+.sic-consultation-dialog__email {
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+
+/* ==================================================
+   FRECCIA TELEFONO
+================================================== */
+
+.sic-consultation-dialog__arrow {
+  flex: 0 0 auto;
+
+  color: #3D86C6;
+
+  font-size: 22px;
+  font-weight: 400;
+}
+
+
+/* ==================================================
+   ICONA COPIA EMAIL
+
+   Nessuna scritta "Copia indirizzo".
+   Rimane solamente l'icona.
+================================================== */
+
+.sic-consultation-dialog__copy {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+
+  padding: 5px;
+
+  border: 0;
+  border-radius: 7px;
+
+  background: transparent;
+  color: #3D86C6;
+
+  cursor: pointer;
+
+  transition:
+    background 0.2s ease,
+    color 0.2s ease;
+}
+
+.sic-consultation-dialog__copy:hover {
+  background: #EDF6FC;
+}
+
+.sic-consultation-dialog__copy svg {
+  display: block;
+
+  width: 20px;
+  height: 20px;
+}
+
+
+/* ICONA DI CONFERMA */
+
+.sic-consultation-dialog__copy .sic-copy-check {
+  display: none;
+}
+
+.sic-consultation-dialog__copy.is-copied {
+  color: #277245;
+  background: #EDF7F1;
+}
+
+.sic-consultation-dialog__copy.is-copied
+.sic-copy-original {
+  display: none;
+}
+
+.sic-consultation-dialog__copy.is-copied
+.sic-copy-check {
+  display: block;
+}
+
+
+/* ==================================================
+   ACCESSIBILITÀ
+================================================== */
+
+.sic-consultation-dialog button:focus-visible,
+.sic-consultation-dialog a:focus-visible {
+  outline: 2px solid #3D86C6;
+  outline-offset: 3px;
+}
+
+
+/* MESSAGGIO DI CONFERMA NON VISIBILE */
+
+.sic-consultation-dialog__status {
+  position: absolute;
+
+  width: 1px;
+  height: 1px;
+
+  padding: 0;
+  margin: -1px;
+
+  overflow: hidden;
+
+  clip: rect(0, 0, 0, 0);
+
+  white-space: nowrap;
+  border: 0;
+}
+
+
+/* ==================================================
+   POP-UP - VERSIONE SMARTPHONE
+================================================== */
+
+@media (max-width: 767px) {
+
+  dialog.sic-consultation-dialog {
+    width: calc(100% - 24px);
+    max-width: 380px;
+
+    padding: 34px 15px 20px;
+
+    border-radius: 18px;
+  }
+
+  .sic-consultation-dialog__title {
+    font-size: 21px;
+  }
+
+  .sic-consultation-dialog__description {
+    margin: 10px 0 20px;
+    font-size: 14px;
+  }
+
+  .sic-consultation-dialog__option {
+    min-height: 70px;
+
+    padding: 11px 10px;
+
+    gap: 9px;
+  }
+
+  .sic-consultation-dialog__icon {
+    width: 38px;
+    height: 38px;
+    flex-basis: 38px;
+  }
+
+  .sic-consultation-dialog__icon svg {
+    width: 20px;
+    height: 20px;
+  }
+
+  .sic-consultation-dialog__text strong {
+    font-size: 15px;
+  }
+
+  .sic-consultation-dialog__text span {
+    font-size: 12px;
+  }
+
+  .sic-consultation-dialog__arrow {
+    font-size: 18px;
+  }
+
+  .sic-consultation-dialog__copy {
+    width: 30px;
+    height: 30px;
+    flex-basis: 30px;
+  }
+
+  .sic-consultation-dialog__copy svg {
+    width: 18px;
+    height: 18px;
+  }
+
+}
+
+
+/* SMARTPHONE MOLTO STRETTI */
+
+@media (max-width: 360px) {
+
+  dialog.sic-consultation-dialog {
+    padding-left: 10px;
+    padding-right: 10px;
+  }
+
+  .sic-consultation-dialog__option {
+    padding-left: 8px;
+    padding-right: 8px;
+    gap: 7px;
+  }
+
+  .sic-consultation-dialog__text span {
+    font-size: 11px;
+  }
+
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+
+  .sic-consultation-dialog__option,
+  .sic-consultation-dialog__copy {
+    transition: none;
+  }
+
+}
+
+</style>
+
+
+<script>
+
+/* =========================================================
+   FUNZIONAMENTO POP-UP CONSULENZA
+
+   MECCANISMO RIPRESO DAL CODICE:
+   FLASHPLAN - TESTIMONIANZE COMMUNITY
+
+   - Ricerca della pagina principale accessibile
+   - Trasferimento degli stili
+   - Creazione di un elemento dialog
+   - Apertura tramite showModal()
+   - Chiusura tramite X, clic esterno o ESC
+   - Copia email tramite icona
+========================================================= */
+
+(function () {
+
+  const banners = document.querySelectorAll(
+    ".sic-plug-banner-minimal"
+  );
+
+  const sourceStyles = document.getElementById(
+    "sicConsultationDialogStyles"
+  );
+
+  if (!sourceStyles) return;
+
+
+  /* ==================================================
+     CONTATTI
+
+     MODIFICARE QUI EVENTUALMENTE TELEFONO ED EMAIL
+  ================================================== */
+
+  const phoneNumber = "+393773939380";
+
+  const phoneDisplay = "+39 377 3939380";
+
+  const emailAddress = "info@solarinfocommunity.it";
+
+
+  /* ==================================================
+     INDIVIDUAZIONE DELLA PAGINA PRINCIPALE
+
+     Stessa formula del pop-up delle testimonianze
+     FlashPlan.
+  ================================================== */
+
+  let popupDocument = document;
+  let popupWindow = window;
+
+  try {
+
+    while (popupWindow.parent !== popupWindow) {
+
+      const parentDocument =
+        popupWindow.parent.document;
+
+      if (!parentDocument.body) break;
+
+      popupWindow = popupWindow.parent;
+      popupDocument = parentDocument;
+
+    }
+
+  } catch (error) {
+
+    // Mantiene il documento accessibile più esterno.
+
+  }
+
+
+  /* ==================================================
+     TRASFERIMENTO DEGLI STILI NELLA PAGINA HOST
+  ================================================== */
+
+  if (popupDocument !== document) {
+
+    let hostStyles = popupDocument.getElementById(
+      "sicConsultationHostStyles"
+    );
+
+    if (!hostStyles) {
+
+      hostStyles =
+        popupDocument.createElement("style");
+
+      hostStyles.id =
+        "sicConsultationHostStyles";
+
+      popupDocument.head.appendChild(
+        hostStyles
+      );
+
+    }
+
+    hostStyles.textContent =
+      sourceStyles.textContent;
+
+
+    /* CARICAMENTO FONT MONTSERRAT */
+
+    if (!popupDocument.getElementById(
+      "sicConsultationHostFont"
+    )) {
+
+      const fontLink =
+        popupDocument.createElement("link");
+
+      fontLink.id = "sicConsultationHostFont";
+
+      fontLink.rel = "stylesheet";
+
+      fontLink.href =
+        "https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap";
+
+      popupDocument.head.appendChild(
+        fontLink
+      );
+
+    }
+
+  }
+
+
+  /* ==================================================
+     INIZIALIZZAZIONE DEL BANNER
+  ================================================== */
+
+  banners.forEach(function (banner) {
+
+    if (
+      banner.dataset.consultationInitialized === "true"
+    ) {
+      return;
+    }
+
+    const openButton = banner.querySelector(
+      "[data-sic-consultation-open]"
+    );
+
+    if (!openButton) return;
+
+    banner.dataset.consultationInitialized = "true";
+
+
+    /* ==================================================
+       CREAZIONE DEL POP-UP NELLA PAGINA PRINCIPALE
+    ================================================== */
+
+    const consultationDialog =
+      popupDocument.createElement("dialog");
+
+    consultationDialog.className =
+      "sic-consultation-dialog";
+
+    const titleId =
+      "sic-consultation-title-" +
+      Math.random().toString(36).slice(2);
+
+    consultationDialog.setAttribute(
+      "aria-labelledby",
+      titleId
+    );
+
+
+    /* ==================================================
+       CONTENUTO HTML DEL POP-UP
+    ================================================== */
+
+    consultationDialog.innerHTML = `
+
+      <!-- CHIUSURA -->
+
+      <button
+        type="button"
+        class="sic-consultation-dialog__close"
+        aria-label="Chiudi"
+        autofocus
+      >
+        ×
+      </button>
+
+
+      <!-- TITOLO -->
+
+      <h3
+        class="sic-consultation-dialog__title"
+        id="${titleId}"
+      >
+        Prenota una consulenza
+      </h3>
+
+      <p class="sic-consultation-dialog__description">
+        Scegli come preferisci contattarci.
+      </p>
+
+
+      <div class="sic-consultation-dialog__options">
+
+
+        <!-- ==========================================
+             OPZIONE TELEFONO
+        =========================================== -->
+
+        <div class="sic-consultation-dialog__option">
+
+        <a href="tel:${phoneNumber}" class="sic-consultation-dialog__phone">
+
+          <div class="sic-consultation-dialog__icon">
+
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2
+              19.79 19.79 0 0 1-8.63-3.07
+              19.5 19.5 0 0 1-6-6
+              19.79 19.79 0 0 1-3.07-8.67
+              A2 2 0 0 1 4.11 2h3
+              a2 2 0 0 1 2 1.72
+              c.12.96.36 1.9.7 2.81
+              a2 2 0 0 1-.45 2.11L8.09 9.91
+              a16 16 0 0 0 6 6l1.27-1.27
+              a2 2 0 0 1 2.11-.45
+              c.91.34 1.85.58 2.81.7
+              A2 2 0 0 1 22 16.92z"/>
+
+            </svg>
+
+          </div>
+
+          <div class="sic-consultation-dialog__text">
+
+            <strong>Chiamaci</strong>
+
+            <span>${phoneDisplay}</span>
+
+          </div>
+
+        </a>
+
+          <a
+            href="https://wa.me/${phoneNumber.replace(/\D/g, "")}"
+            class="sic-consultation-dialog__whatsapp"
+            target="_blank"
+            rel="noopener noreferrer"
+            aria-label="Scrivici su WhatsApp"
+            title="Scrivici su WhatsApp"
+          >
+            <img
+              src="https://assets.zyrosite.com/KAOL3lZnFqGTdVeo/whatsapp_icon-f16nde65gc2xhutO.png"
+              alt=""
+              width="28"
+              height="28"
+            >
+          </a>
+
+          <a
+            href="tel:${phoneNumber}"
+            class="sic-consultation-dialog__arrow"
+            aria-label="Chiama ${phoneDisplay}"
+          >
+            <svg
+              viewBox="0 0 24 24"
+              width="23"
+              height="23"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2
+              19.79 19.79 0 0 1-8.63-3.07
+              19.5 19.5 0 0 1-6-6
+              19.79 19.79 0 0 1-3.07-8.67
+              A2 2 0 0 1 4.11 2h3
+              a2 2 0 0 1 2 1.72
+              c.12.96.36 1.9.7 2.81
+              a2 2 0 0 1-.45 2.11L8.09 9.91
+              a16 16 0 0 0 6 6l1.27-1.27
+              a2 2 0 0 1 2.11-.45
+              c.91.34 1.85.58 2.81.7
+              A2 2 0 0 1 22 16.92z"/>
+            </svg>
+          </a>
+
+        </div>
+
+
+        <!-- ==========================================
+             OPZIONE EMAIL
+
+             Nessun link mailto.
+             Solo indirizzo e icona per la copia.
+        =========================================== -->
+
+        <div class="sic-consultation-dialog__option">
+
+          <div class="sic-consultation-dialog__icon">
+
+            <svg
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+
+              <rect
+                x="3"
+                y="5"
+                width="18"
+                height="14"
+                rx="2"
+              />
+
+              <path d="m3 7 9 6 9-6"/>
+
+            </svg>
+
+          </div>
+
+          <div class="sic-consultation-dialog__text">
+
+            <strong>Scrivici</strong>
+
+            <span class="sic-consultation-dialog__email">
+              ${emailAddress}
+            </span>
+
+          </div>
+
+
+          <!-- ICONA COPIA -->
+
+          <button
+            type="button"
+            class="sic-consultation-dialog__copy"
+            aria-label="Copia indirizzo email"
+            title="Copia email"
+          >
+
+            <!-- ICONA INIZIALE -->
+
+            <svg
+              class="sic-copy-original"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+
+              <rect
+                x="8"
+                y="8"
+                width="12"
+                height="12"
+                rx="2"
+              />
+
+              <path d="M16 8V5a1 1 0 0 0-1-1H5
+              a1 1 0 0 0-1 1v10
+              a1 1 0 0 0 1 1h3"/>
+
+            </svg>
+
+
+            <!-- SPUNTA VERDE DOPO LA COPIA -->
+
+            <svg
+              class="sic-copy-check"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+
+              <path d="m5 12 4 4L19 6"/>
+
+            </svg>
+
+          </button>
+
+        </div>
+
+      </div>
+
+
+      <!-- CONFERMA ACCESSIBILE -->
+
+      <p
+        class="sic-consultation-dialog__status"
+        aria-live="polite"
+      ></p>
+
+    `;
+
+
+    /* INSERIMENTO NELLA PAGINA PRINCIPALE */
+
+    popupDocument.body.appendChild(
+      consultationDialog
+    );
+
+
+    const closeButton =
+      consultationDialog.querySelector(
+        ".sic-consultation-dialog__close"
+      );
+
+    const copyButton =
+      consultationDialog.querySelector(
+        ".sic-consultation-dialog__copy"
+      );
+
+    const emailText =
+      consultationDialog.querySelector(
+        ".sic-consultation-dialog__email"
+      );
+
+    const status =
+      consultationDialog.querySelector(
+        ".sic-consultation-dialog__status"
+      );
+
+    let previousOverflow = "";
+    let previousHtmlOverflow = "";
+    let copyTimer = null;
+    let savedScrollPositions = [];
+    let previousBodyStyles = null;
+
+    function unlockPage() {
+      if (!previousBodyStyles) return;
+
+      Object.keys(previousBodyStyles).forEach(function (property) {
+        popupDocument.body.style[property] = previousBodyStyles[property];
+      });
+      previousBodyStyles = null;
+      popupDocument.body.style.overflow = previousOverflow;
+      popupDocument.documentElement.style.overflow = previousHtmlOverflow;
+      restoreScrollPositions();
+    }
+
+    function restoreScrollPositions() {
+      savedScrollPositions.forEach(function (position) {
+        position.window.scrollTo({
+          left: position.x,
+          top: position.y,
+          behavior: "instant"
+        });
+      });
+    }
+
+
+    /* ==================================================
+       APERTURA DEL POP-UP
+
+       Stessa funzione utilizzata per le testimonianze:
+       dialog.showModal()
+    ================================================== */
+
+    openButton.addEventListener("click", function () {
+
+      if (consultationDialog.open) return;
+
+      // Preserve the host page and any embedding frame during modal focus.
+      savedScrollPositions = [];
+      let currentWindow = window;
+
+      while (true) {
+        savedScrollPositions.push({
+          window: currentWindow,
+          x: currentWindow.scrollX,
+          y: currentWindow.scrollY
+        });
+
+        if (currentWindow === popupWindow) break;
+        currentWindow = currentWindow.parent;
+      }
+
+      previousOverflow =
+        popupDocument.body.style.overflow;
+
+      previousHtmlOverflow =
+        popupDocument.documentElement.style.overflow;
+
+      // Pin the visible page before showModal moves focus to the host dialog.
+      // Overflow alone can reset the viewport in an embedded website builder.
+      const hostPosition = savedScrollPositions[savedScrollPositions.length - 1];
+      const bodyStyle = popupDocument.body.style;
+      const bodyWidth = popupDocument.body.getBoundingClientRect().width;
+      previousBodyStyles = {};
+
+      ["position", "top", "left", "width", "overflow"].forEach(function (property) {
+        previousBodyStyles[property] = bodyStyle[property];
+      });
+
+      bodyStyle.position = "fixed";
+      bodyStyle.top = -hostPosition.y + "px";
+      bodyStyle.left = -hostPosition.x + "px";
+      bodyStyle.width = bodyWidth + "px";
+      bodyStyle.overflow = "hidden";
+
+      try {
+        consultationDialog.showModal();
+        closeButton.focus({ preventScroll: true });
+      } catch (error) {
+        unlockPage();
+        throw error;
+      }
+
+    });
+
+
+    /* ==================================================
+       CHIUSURA CON LA X
+    ================================================== */
+
+    closeButton.addEventListener("click", function () {
+
+      consultationDialog.close();
+
+    });
+
+
+    /* ==================================================
+       CHIUSURA CLICCANDO ALL'ESTERNO
+
+       Stessa formula del codice FlashPlan.
+    ================================================== */
+
+    consultationDialog.addEventListener(
+      "click",
+      function (event) {
+
+        if (
+          event.target !== consultationDialog
+        ) {
+          return;
+        }
+
+        const rect =
+          consultationDialog.getBoundingClientRect();
+
+        if (
+          event.clientX < rect.left ||
+          event.clientX > rect.right ||
+          event.clientY < rect.top ||
+          event.clientY > rect.bottom
+        ) {
+
+          consultationDialog.close();
+
+        }
+
+      }
+    );
+
+
+    /* ==================================================
+       RIPRISTINO PAGINA DOPO LA CHIUSURA
+
+       Funziona anche quando si preme ESC.
+    ================================================== */
+
+    consultationDialog.addEventListener(
+      "close",
+      function () {
+
+        unlockPage();
+
+        if (openButton.isConnected) {
+
+          openButton.focus({
+            preventScroll: true
+          });
+
+        }
+
+        restoreScrollPositions();
+
+      }
+    );
+
+
+    /* ==================================================
+       COPIA DELL'INDIRIZZO EMAIL
+    ================================================== */
+
+    copyButton.addEventListener(
+      "click",
+      async function () {
+
+        let copied = false;
+
+
+        /* METODO PRINCIPALE */
+
+        try {
+
+          await popupWindow.navigator.clipboard
+            .writeText(emailAddress);
+
+          copied = true;
+
+        } catch (error) {
+
+
+          /* METODO ALTERNATIVO */
+
+          const temporaryField =
+            popupDocument.createElement("textarea");
+
+          temporaryField.value =
+            emailAddress;
+
+          temporaryField.style.position =
+            "fixed";
+
+          temporaryField.style.opacity =
+            "0";
+
+          consultationDialog.appendChild(
+            temporaryField
+          );
+
+          temporaryField.focus({ preventScroll: true });
+
+          temporaryField.select();
+
+          temporaryField.setSelectionRange(
+            0,
+            emailAddress.length
+          );
+
+          try {
+
+            copied = popupDocument.execCommand(
+              "copy"
+            );
+
+          } catch (copyError) {
+
+            copied = false;
+
+          }
+
+          temporaryField.remove();
+
+          copyButton.focus({
+            preventScroll: true
+          });
+
+        }
+
+
+        /* CONFERMA TRAMITE SPUNTA VERDE */
+
+        if (copied) {
+
+          copyButton.classList.add(
+            "is-copied"
+          );
+
+          copyButton.setAttribute(
+            "aria-label",
+            "Indirizzo email copiato"
+          );
+
+          copyButton.title = "Copiato!";
+
+          status.textContent =
+            "Indirizzo email copiato negli appunti.";
+
+          clearTimeout(copyTimer);
+
+          copyTimer = setTimeout(function () {
+
+            copyButton.classList.remove(
+              "is-copied"
+            );
+
+            copyButton.setAttribute(
+              "aria-label",
+              "Copia indirizzo email"
+            );
+
+            copyButton.title =
+              "Copia email";
+
+            status.textContent = "";
+
+          }, 2500);
+
+        } else {
+
+
+          /* SE LA COPIA AUTOMATICA NON È DISPONIBILE,
+             SELEZIONA L'INDIRIZZO PER LA COPIA MANUALE */
+
+          const selection =
+            popupWindow.getSelection();
+
+          if (selection) {
+
+            const range =
+              popupDocument.createRange();
+
+            range.selectNodeContents(
+              emailText
+            );
+
+            selection.removeAllRanges();
+
+            selection.addRange(range);
+
+          }
+
+          copyButton.title =
+            "Copia manualmente l'indirizzo selezionato";
+
+          status.textContent =
+            "Copia automatica non disponibile. Seleziona e copia l'indirizzo email.";
+
+        }
+
+      }
+    );
+
+
+    /* ==================================================
+       RIMOZIONE DEL POP-UP ALL'USCITA DALLA PAGINA
+    ================================================== */
+
+    window.addEventListener(
+      "pagehide",
+      function (event) {
+
+        if (consultationDialog.open) {
+
+          consultationDialog.close();
+
+          unlockPage();
+
+        }
+
+        if (!event.persisted) {
+
+          clearTimeout(copyTimer);
+
+          consultationDialog.remove();
+
+        }
+
+      }
+    );
+
+  });
+
+})();
+
+</script>
